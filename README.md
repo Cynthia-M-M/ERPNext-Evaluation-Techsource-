@@ -1,18 +1,10 @@
-# 🚀 ERPNext Evaluation & Implementation: Techsource Pvt. Ltd.
+# 🚀 ERPNext Evaluation & Implementation: 
 
 ![ERPNext](https://img.shields.io/badge/ERPNext-System_Configuration-blue?logo=frappe) ![Domain](https://img.shields.io/badge/Domain-Manufacturing_%26_Retail-success) ![Role](https://img.shields.io/badge/Role-Functional_Consultant-orange)
 
 > **Executive Summary:** A comprehensive, end-to-end evaluation and functional configuration of ERPNext for **Techsource Pvt. Ltd.**, an enterprise operating in hardware manufacturing and B2B retail. 
 
 This repository serves as a functional portfolio piece demonstrating deep expertise in mapping complex business processes to the Frappe/ERPNext ecosystem without requiring custom code overhead.
-
----
-
-## 📂 Repository Contents
-
-* 📄 **[Techsource_ERPNext_Evaluation.pdf](./Techsource_ERPNext_Evaluation.pdf)** - *The complete functional specification and visual proof of execution.*
-
-*(Note: Open the PDF above to view the step-by-step transaction ledgers, stock movements, and system screenshots).*
 
 ---
 
